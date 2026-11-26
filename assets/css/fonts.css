@@ -1,0 +1,62 @@
+/* Self-hosted OFL font, shared by Arabic owner and visitor interfaces. */
+@font-face {
+    font-family: 'B5 Arabic';
+    src: url('../fonts/noto-kufi-arabic-400.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'B5 Arabic';
+    src: url('../fonts/noto-kufi-arabic-700.ttf') format('truetype');
+    font-weight: 600 900;
+    font-style: normal;
+    font-display: swap;
+}
+.rtl .b5tools-admin,
+.rtl .b5tools-widget,
+.b5tools-assessment[lang="ar"],
+[lang|="ar"] .b5tools-type-library,
+.b5tools-type-library[lang="ar"],
+[lang|="ar"] .b5tools-type-detail,
+[lang|="ar"] .b5tools-pdf-preview {
+    font-family: 'B5 Arabic', Tahoma, sans-serif;
+    line-height: 1.8;
+}
+.rtl .b5tools-admin h1,
+.rtl .b5tools-admin h2,
+.rtl .b5tools-admin h3,
+.rtl .b5tools-admin h4,
+.rtl .b5tools-admin h5,
+.rtl .b5tools-admin h6,
+.rtl .b5tools-admin legend,
+.b5tools-assessment[lang="ar"] h2,
+.b5tools-assessment[lang="ar"] h3,
+.b5tools-assessment[lang="ar"] legend {
+    font-family: 'B5 Arabic', Tahoma, sans-serif;
+}
+.b5tools-assessment[lang="ar"] .b5tools-result-name,
+.b5tools-assessment[lang="ar"] .b5tools-result-facet--quote .b5tools-result-facet-value,
+.b5tools-assessment[lang="ar"][data-b5tools-theme="editorial"] h2,
+.rtl .b5tools-admin .b5tools-pdf-preview-card.is-serif h3,
+.rtl .b5tools-admin .b5tools-pdf-preview-card.is-serif .b5tools-pdf-preview-lead strong {
+    font-family: 'B5 Arabic', Tahoma, sans-serif;
+    font-style: normal;
+    letter-spacing: 0;
+    line-height: 1.6;
+}
+.b5tools-assessment[lang="ar"] button,
+.b5tools-assessment[lang="ar"] input,
+.b5tools-assessment[lang="ar"] select,
+.rtl .b5tools-admin button,
+.rtl .b5tools-admin input,
+.rtl .b5tools-admin select,
+.rtl .b5tools-admin textarea {
+    font-family: inherit;
+}
+.b5tools-assessment[lang="ar"] input[type="email"],
+.rtl .b5tools-admin input[type="url"],
+.rtl .b5tools-admin input[type="email"] {
+    direction: ltr;
+    text-align: start;
+}

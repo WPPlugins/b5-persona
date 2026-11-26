@@ -1,0 +1,265 @@
+/* Shared portrait presentation for Free and Pro. */
+.b5tools-type-library.b5tools-personality-portraits {
+    container: b5tools-personality-library / inline-size;
+}
+
+.b5tools-type-guide.b5tools-personality-portraits {
+    container-name: b5tools-type-guide b5tools-personality-library;
+}
+
+.b5tools-personality-portraits .b5tools-type-library__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 36px 24px;
+    border: 0;
+}
+
+.b5tools-personality-portraits .b5tools-type-card {
+    position: relative;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas: "art art" "copy arrow";
+    align-items: start;
+    align-content: start;
+    gap: 14px 12px;
+    padding: 0 !important;
+    border: 0 !important;
+}
+
+.b5tools-personality-portraits .b5tools-type-card:hover {
+    background: transparent !important;
+}
+
+.b5tools-personality-portraits .b5tools-type-card:focus-visible {
+    outline-offset: 6px;
+}
+
+.b5tools-personality-portraits .b5tools-type-card__icon {
+    grid-area: art;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 4;
+    padding: 24px 12px 12px;
+    overflow: hidden;
+    border: 0;
+    border-radius: 14px;
+    background: color-mix(in srgb, var(--b5tools-type-accent) 9%, #fff9f0);
+}
+
+.b5tools-personality-portraits .b5tools-type-card__icon svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-width: 320px;
+    aspect-ratio: 1;
+}
+
+.b5tools-personality-portraits .b5tools-type-card__number {
+    display: block;
+    position: absolute;
+    inset-block-start: 13px;
+    inset-inline-start: 15px;
+    min-width: 0;
+    color: var(--b5tools-type-accent);
+    font-size: 0.6em;
+}
+
+.b5tools-personality-portraits .b5tools-type-card__copy {
+    grid-area: copy;
+    gap: 8px;
+}
+
+.b5tools-personality-portraits .b5tools-type-card__copy strong {
+    font-size: clamp(1.2rem, 4cqi, 1.6rem);
+    line-height: 1.4;
+}
+
+.b5tools-personality-portraits .b5tools-type-card__copy > span {
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+.b5tools-personality-portraits .b5tools-type-card__arrow {
+    grid-area: arrow;
+    align-self: start;
+    line-height: 1.4;
+}
+
+.b5tools-personality-portraits .b5tools-type-guide__hero {
+    grid-template-columns: minmax(0, 1fr) clamp(160px, 28cqi, 220px);
+    align-items: center;
+    gap: 32px;
+    padding-bottom: 36px;
+}
+
+.b5tools-personality-portraits .b5tools-type-guide__hero > div {
+    min-width: 0;
+}
+
+.b5tools-personality-portraits .b5tools-type-guide__hero h2 {
+    font-size: clamp(2rem, 7cqi, 3.5rem);
+    letter-spacing: -0.02em;
+    line-height: 1.35;
+    margin-bottom: 12px;
+}
+
+.b5tools-personality-portraits .b5tools-type-guide__tagline {
+    font-size: clamp(1rem, 2.8cqi, 1.25rem);
+    line-height: 1.7;
+}
+
+.b5tools-personality-portraits .b5tools-type-guide__icon {
+    grid-column: 2;
+    grid-row: 1;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 4;
+    padding: 24px 12px 12px;
+    border: 0;
+    border-radius: 14px;
+    background: color-mix(in srgb, var(--b5tools-type-accent) 9%, #fff9f0);
+}
+
+.b5tools-personality-portraits .b5tools-type-guide__icon svg {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1;
+}
+
+.b5tools-personality-portraits .b5tools-result {
+    container: b5tools-personality-result / inline-size;
+}
+
+.b5tools-personality-portraits .b5tools-result .b5tools-result-hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 168px;
+    align-items: center;
+    gap: 24px;
+    padding: 24px;
+}
+
+.b5tools-personality-portraits .b5tools-result .b5tools-result-hero-copy {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+.b5tools-personality-portraits .b5tools-result .b5tools-result-medallion {
+    grid-column: 2;
+    grid-row: 1;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 4;
+    padding: 16px 8px 8px;
+    border: 0;
+    border-radius: 14px;
+    background: color-mix(in srgb, var(--b5tools-result-accent) 9%, #fff9f0);
+    box-shadow: none;
+}
+
+.b5tools-personality-portraits .b5tools-result .b5tools-result-medallion svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1;
+}
+
+.b5tools-assessment.b5tools-personality-portraits .b5tools-result .b5tools-result-name {
+    font-size: clamp(1.5rem, 6cqi, 2.5rem);
+    line-height: 1.4;
+    margin-block: 8px 12px;
+}
+
+.b5tools-assessment.b5tools-personality-portraits .b5tools-result .b5tools-result-tagline {
+    line-height: 1.7;
+}
+
+@container b5tools-personality-library (min-width: 56rem) {
+    .b5tools-personality-portraits .b5tools-type-library__grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+
+@container b5tools-personality-library (max-width: 28rem) {
+    .b5tools-personality-portraits .b5tools-type-guide__hero {
+        grid-template-columns: minmax(0, 1fr) 104px;
+        gap: 18px;
+        padding-bottom: 28px;
+    }
+    .b5tools-personality-portraits .b5tools-type-guide__hero h2 {
+        font-size: clamp(1.4rem, 7cqi, 1.8rem);
+        margin-bottom: 8px;
+    }
+    .b5tools-personality-portraits .b5tools-type-guide__icon {
+        padding: 12px 6px 6px;
+        border-radius: 12px;
+    }
+    .b5tools-personality-portraits .b5tools-type-guide__tagline {
+        font-size: 1rem;
+    }
+    .b5tools-personality-portraits .b5tools-type-library__grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 24px;
+    }
+    .b5tools-personality-portraits .b5tools-type-card {
+        grid-template-columns: 118px minmax(0, 1fr);
+        grid-template-rows: auto 1fr;
+        grid-template-areas: "art copy" "art arrow";
+        align-items: start;
+        gap: 8px 18px;
+    }
+    .b5tools-personality-portraits .b5tools-type-card__icon {
+        width: 118px;
+        padding: 16px 6px 6px;
+        border-radius: 12px;
+    }
+    .b5tools-personality-portraits .b5tools-type-card__copy {
+        align-self: end;
+        padding-top: 10px;
+    }
+    .b5tools-personality-portraits .b5tools-type-card__copy strong {
+        font-size: 1.25rem;
+    }
+    .b5tools-personality-portraits .b5tools-type-card__copy > span {
+        font-size: 0.95rem;
+    }
+    .b5tools-personality-portraits .b5tools-type-card__number {
+        display: none;
+    }
+    .b5tools-personality-portraits .b5tools-type-card__arrow {
+        font-size: 1rem;
+    }
+}
+
+@container b5tools-personality-result (max-width: 28rem) {
+    .b5tools-personality-portraits .b5tools-result .b5tools-result-hero {
+        grid-template-columns: minmax(0, 1fr) 100px;
+        gap: 14px;
+        padding: 16px;
+    }
+    .b5tools-personality-portraits .b5tools-result .b5tools-result-medallion {
+        padding: 12px 6px 6px;
+        border-radius: 12px;
+    }
+    .b5tools-assessment.b5tools-personality-portraits .b5tools-result .b5tools-result-name {
+        font-size: clamp(1.3rem, 6.5cqi, 1.6rem);
+        margin-block: 6px 8px;
+    }
+    .b5tools-assessment.b5tools-personality-portraits .b5tools-result .b5tools-result-tagline {
+        font-size: 14px;
+    }
+}
+
+@media print {
+    .b5tools-personality-portraits .b5tools-result-hero {
+        grid-template-columns: minmax(0, 1fr) 44mm !important;
+    }
+    .b5tools-personality-portraits .b5tools-result-medallion {
+        width: 44mm !important;
+        height: auto !important;
+        aspect-ratio: 3 / 4 !important;
+        border: 0 !important;
+        border-radius: 14px !important;
+    }
+    .b5tools-personality-portraits .b5tools-result-medallion svg {
+        width: 100% !important;
+        height: auto !important;
+    }
+}

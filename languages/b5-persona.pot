@@ -1,0 +1,2042 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: B5Tools 0.5.18\n"
+"Report-Msgid-Bugs-To: hello@b5tools.ly\n"
+"POT-Creation-Date: 2026-09-29 00:00+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: b5-persona\n"
+
+#: assets/js/assessment.js:706
+msgid "%1$d of %2$d answered"
+msgstr ""
+
+#: assets/js/assessment.js:697
+msgid "%1$d of %2$d questions answered"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1914
+msgid "%1$s includes %2$s live assessments per month. Testing here does not use that allowance."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1898
+msgid "%1$s of %2$s development assessments used this month"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1899
+msgid "%1$s of %2$s live assessments used this month"
+msgstr ""
+
+#: assets/js/assessment.js:1716
+msgid "%s (opens in a new tab)"
+msgstr ""
+
+#: includes/pro-showcase.php:25
+msgid "%s version"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:2344
+msgid "1-2 minutes"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:2000
+msgid "12 months"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:2345
+msgid "2-5 minutes"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1998
+msgid "30 days"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:2346
+msgid "5+ minutes"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1997
+msgid "7 days"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1999
+msgid "90 days"
+msgstr ""
+
+#: includes/pro-showcase.php:80
+msgid "A lead tied to the result"
+msgstr ""
+
+#: assets/js/assessment.js:32
+msgid "A little"
+msgstr ""
+
+#: includes/pro-showcase.php:46
+msgid "A report with your name on it."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:3898
+msgid "About the %s"
+msgstr ""
+
+#: includes/pro-status.php:20
+msgid "Access"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1847 includes/class-b5tools-wp-plugin.php:2451
+msgid "Account suspended"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1979
+msgid "Activity on this site."
+msgstr ""
+
+#: includes/pro-showcase.php:26
+msgid "Add branded PDF reports, offers by personality type and email follow-up."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1469
+msgid "Add one small link beneath the result introduction. It opens the matching guide on your selected library page, or B5Tools.ly as a fallback."
+msgstr ""
+
+#: includes/pro-showcase.php:64
+msgid "Add Pro to the site you already built."
+msgstr ""
+
+#: includes/privacy-settings.php:17
+msgid "Add the B5Tools service name and an optional profile link below the assessment and result."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1108
+msgid "Add to your site"
+msgstr ""
+
+#: assets/js/block-editor.js:276
+msgid "Advanced"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1109
+msgid "After connecting, paste this shortcode into any page or post."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:3885
+msgid "All personality types"
+msgstr ""
+
+#: includes/privacy-settings.php:11
+msgid "Allow result sharing"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1793
+msgid "Allowed domains"
+msgstr ""
+
+#: includes/pro-showcase.php:50
+msgid "An offer that fits the person."
+msgstr ""
+
+#: includes/pro-showcase.php:32
+msgid "Analytics"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:2005
+msgid "Analytics range"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:2208
+msgid "Anchor"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:2282
+msgid "Anonymous"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1776
+msgid "API endpoint"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1419
+msgid "Appearance"
+msgstr ""
+
+#: assets/js/block-editor.js:291 assets/js/block-editor.js:348
+msgid "Arabic"
+msgstr ""
+
+#: assets/js/block-editor.js:87
+msgid "assessment"
+msgstr ""
+
+#: assets/js/block-editor.js:175
+msgid "Assessment"
+msgstr ""
+
+#: assets/js/block-editor.js:278
+msgid "Assessment ID"
+msgstr ""
+
+#: assets/js/pro-showcase.js:11
+msgid "Assessment layouts"
+msgstr ""
+
+#: assets/js/block-editor.js:193
+msgid "Assessment page URL"
+msgstr ""
+
+#: includes/display-summary.php:32
+msgid "Assessment screenshot"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1108
+msgid "Assessment shortcode"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1255
+msgid "Assessments will stop working until you reconnect. Plugin settings and local WordPress data will remain."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1302
+msgid "Available because B5TOOLS_WP_ENABLE_MANUAL_KEY is enabled for this installation."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1758 includes/class-b5tools-wp-plugin.php:451 includes/class-b5tools-wp-plugin.php:452 includes/class-b5tools-wp-plugin.php:880 includes/pro-status.php:28
+msgid "B5 Persona"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:5135
+msgid "B5 Persona %s"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:940
+msgid "B5 Persona settings"
+msgstr ""
+
+#: assets/js/block-editor.js:306 includes/class-b5tools-wp-plugin.php:1431
+msgid "B5Tools"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1169
+msgid "B5Tools account suspended"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:443
+msgid "B5Tools activity"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:4858
+msgid "B5Tools API request failed."
+msgstr ""
+
+#: assets/js/block-editor.js:154
+msgid "B5Tools assessment"
+msgstr ""
+
+#: assets/js/block-editor.js:82
+msgid "B5Tools Assessment"
+msgstr ""
+
+#: assets/js/block-editor.js:170
+msgid "B5Tools block"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:3370
+msgid "B5Tools connect expired or was not started from this WordPress admin."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:3401
+msgid "B5Tools connected but did not return a site credential."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:3418
+msgid "B5Tools connected. This WordPress site now has a secure site key."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:4874
+msgid "B5Tools could not connect this site. Try again or open your B5Tools account for details."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1862
+msgid "B5Tools could not verify the saved site connection."
+msgstr ""
+
+#: assets/js/block-editor.js:363 includes/class-b5tools-wp-plugin.php:3821
+msgid "B5Tools guide library"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1855
+msgid "B5Tools is ready to use on this WordPress site."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:758 includes/class-b5tools-wp-plugin.php:771
+msgid "B5Tools lead"
+msgstr ""
+
+#: assets/js/assessment.js:1427
+msgid "B5Tools personality type result"
+msgstr ""
+
+#: assets/js/block-editor.js:326
+msgid "B5Tools Personality Types"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1763 includes/pro-status.php:24 includes/pro-status.php:8
+msgid "B5Tools Pro"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:5137
+msgid "B5Tools Pro %s"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:759 includes/class-b5tools-wp-plugin.php:772
+msgid "B5Tools result"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:4707
+msgid "B5Tools returned an invalid connect response."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:4774
+msgid "B5Tools returned an invalid response."
+msgstr ""
+
+#: assets/js/assessment.js:839
+msgid "B5Tools returned an unexpected items response."
+msgstr ""
+
+#: assets/js/block-editor.js:154
+msgid "B5Tools saved result"
+msgstr ""
+
+#: includes/privacy-settings.php:51
+msgid "B5Tools service"
+msgstr ""
+
+#: assets/js/block-editor.js:42
+msgid "B5Tools styling"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:3823
+msgid "B5Tools uses your Big Five trait results to suggest a memorable personality type that highlights your strengths. These guides explain common tendencies, while recognising that people with the same type can differ."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:930 includes/class-b5tools-wp-plugin.php:968
+msgid "b5tools.ly"
+msgstr ""
+
+#: assets/js/block-editor.js:334
+msgid "Big Five"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1940
+msgid "Billing"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:4868
+msgid "Billing for this B5Tools account needs attention. Open Billing in B5Tools, then try again."
+msgstr ""
+
+#: includes/pro-showcase.php:42 includes/pro-showcase.php:79
+msgid "Book a discovery call"
+msgstr ""
+
+#: includes/pro-showcase.php:41
+msgid "Branded PDF"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1397
+msgid "Bright, airy layout that fits most sites."
+msgstr ""
+
+#: includes/pro-showcase.php:6
+msgid "Candid"
+msgstr ""
+
+#: includes/pro-showcase.php:50
+msgid "Choose a call to action for each type, or recommend relevant WooCommerce products. Members can return to their saved results."
+msgstr ""
+
+#: assets/js/block-editor.js:259
+msgid "Choose light or dark B5Tools surfaces."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1420
+msgid "Choose the assessment colors and how visitors open the type guides."
+msgstr ""
+
+#: assets/js/assessment.js:853
+msgid "Choose the option that best describes you right now."
+msgstr ""
+
+#: includes/pro-showcase.php:79
+msgid "Choose the text and destination for each type. These examples show how different results can lead to different offers."
+msgstr ""
+
+#: includes/privacy-settings.php:24
+msgid "Choose what visitors can keep and share."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1481
+msgid "Choose where B5Tools should display the type library. It is added to the page automatically; use the block or shortcode only when you want to control its exact position."
+msgstr ""
+
+#: assets/js/block-editor.js:35 includes/class-b5tools-wp-plugin.php:1396 includes/display-summary.php:15
+msgid "Clean"
+msgstr ""
+
+#: includes/display-summary.php:24
+msgid "Clean assessment: heading, page progress and answer choices"
+msgstr ""
+
+#: includes/display-summary.php:27
+msgid "Clean layout · screenshot preview"
+msgstr ""
+
+#: includes/display-summary.php:30
+msgid "Clean layout preview"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1251
+msgid "Close"
+msgstr ""
+
+#: includes/display-summary.php:30 includes/pro-showcase.php:65
+msgid "Close preview"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:2307
+msgid "Coaching session"
+msgstr ""
+
+#: includes/pro-showcase.php:55
+msgid "Collect contact details with consent. Email the result and pass the lead to FluentCRM, WP Fusion or a webhook."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1440
+msgid "Color scheme"
+msgstr ""
+
+#: assets/js/block-editor.js:258
+msgid "Color scheme follows the active WordPress theme."
+msgstr ""
+
+#: assets/js/block-editor.js:52 includes/class-b5tools-wp-plugin.php:1458
+msgid "Comfortable"
+msgstr ""
+
+#: assets/js/block-editor.js:36 assets/js/block-editor.js:53 includes/class-b5tools-wp-plugin.php:1459
+msgid "Compact"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1962
+msgid "completion rate"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1983
+msgid "Completion rate"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1958 includes/class-b5tools-wp-plugin.php:2116
+msgid "completions"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1981 includes/class-b5tools-wp-plugin.php:2056 includes/pro-showcase.php:34
+msgid "Completions"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:998
+msgid "Confirm this site"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1026
+msgid "Confirm your WordPress site below. B5Tools creates a secure key for this domain and returns you here automatically. No API key copying."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1024
+msgid "Connect B5Tools to this site"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:3794
+msgid "Connect or test B5Tools once to load the personality type library."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1048 includes/class-b5tools-wp-plugin.php:1929
+msgid "Connect site"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1868
+msgid "Connect this WordPress site"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1380
+msgid "Connect your site to refresh the available layouts for your plan."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:2439
+msgid "Connected"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1186
+msgid "Connected to %s. Reconnect only if you need to restore this site's connection."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:5073
+msgid "Connection"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1171
+msgid "Connection could not be verified"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1175 includes/class-b5tools-wp-plugin.php:1861
+msgid "Connection needs attention"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1158
+msgid "Connection settings"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:3273
+msgid "Connection successful. Connected plan: %s."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:3207
+msgid "Connection verified."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:2205 includes/class-b5tools-wp-plugin.php:2324
+msgid "Connector"
+msgstr ""
+
+#: includes/pro-showcase.php:56 includes/pro-showcase.php:80
+msgid "Contact details & consent"
+msgstr ""
+
+#: includes/pro-showcase.php:78
+msgid "Conversion funnel"
+msgstr ""
+
+#: includes/pro-showcase.php:6
+msgid "Cooperation style"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1114 includes/class-b5tools-wp-plugin.php:1132 includes/class-b5tools-wp-plugin.php:1140
+msgid "Copied!"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1116 includes/class-b5tools-wp-plugin.php:1134 includes/class-b5tools-wp-plugin.php:1142
+msgid "Copy"
+msgstr ""
+
+#: assets/js/block-editor.js:159
+msgid "Custom display settings"
+msgstr ""
+
+#: assets/js/block-editor.js:37 assets/js/block-editor.js:48 includes/class-b5tools-wp-plugin.php:1444
+msgid "Dark"
+msgstr ""
+
+#: includes/pro-showcase.php:29
+msgid "Dark previews"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:5076 includes/privacy-settings.php:23
+msgid "Data & Privacy"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1355
+msgid "Default mode"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1388
+msgid "Default theme"
+msgstr ""
+
+#: includes/pro-showcase.php:7
+msgid "Deliberate"
+msgstr ""
+
+#: includes/pro-showcase.php:80
+msgid "Delivered through WordPress mail"
+msgstr ""
+
+#: assets/js/block-editor.js:266 includes/class-b5tools-wp-plugin.php:1455
+msgid "Density"
+msgstr ""
+
+#: includes/pro-showcase.php:46
+msgid "Detailed traits, your logo and a clear next step. Shape the PDF in Studio and let visitors keep their result."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1039
+msgid "Detected"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1301
+msgid "Developer API key entry"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:2797
+msgid "Development site"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1851
+msgid "Development site connected"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1225 includes/class-b5tools-wp-plugin.php:1262
+msgid "Disconnect site"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1246
+msgid "Disconnect this site?"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:5074
+msgid "Display"
+msgstr ""
+
+#: assets/js/block-editor.js:215
+msgid "Display override"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1125
+msgid "Display overrides"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1029
+msgid "Domain to connect"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:917
+msgid "Download and activate B5Tools Pro alongside B5 Persona. It uses this site’s existing connection and settings."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:5263 includes/class-b5tools-wp-plugin.php:918
+msgid "Download B5Tools Pro"
+msgstr ""
+
+#: assets/js/assessment.js:1562
+msgid "Download image"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:3840
+msgid "Each type summarises a broad combination of five personality traits. Two people with the same result can still have different habits, needs, and preferences. Use the descriptions to help explain your own tendencies and understand others, without assuming that a type explains everything about a person."
+msgstr ""
+
+#: assets/js/block-editor.js:38 includes/class-b5tools-wp-plugin.php:1404
+msgid "Editorial"
+msgstr ""
+
+#: includes/pro-showcase.php:81
+msgid "Editorial style"
+msgstr ""
+
+#: assets/js/block-editor.js:370
+msgid "Eight type guides will appear here using the active WordPress theme. Visitors can open and share each guide without leaving your site."
+msgstr ""
+
+#: includes/pro-showcase.php:80
+msgid "Email"
+msgstr ""
+
+#: assets/js/block-editor.js:83
+msgid "Embed a B5Tools assessment or saved result view."
+msgstr ""
+
+#: includes/pro-showcase.php:8
+msgid "Emotional response"
+msgstr ""
+
+#: assets/js/block-editor.js:290 assets/js/block-editor.js:347
+msgid "English"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1752
+msgid "Environment"
+msgstr ""
+
+#: includes/pro-showcase.php:41 includes/pro-showcase.php:47
+msgid "Expand the sample PDF report"
+msgstr ""
+
+#: includes/pro-context.php:15
+msgid "Explore B5Tools Pro"
+msgstr ""
+
+#: includes/pro-showcase.php:51 includes/pro-showcase.php:79
+msgid "Explore practical coaching"
+msgstr ""
+
+#: assets/js/assessment.js:1701
+msgid "Explore the %s guide"
+msgstr ""
+
+#: includes/pro-showcase.php:39
+msgid "Explore the charts"
+msgstr ""
+
+#: includes/pro-showcase.php:60
+msgid "Explore the layouts"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:2206 includes/class-b5tools-wp-plugin.php:2323 includes/pro-context.php:10 includes/pro-showcase.php:13 includes/pro-showcase.php:52 includes/pro-showcase.php:56
+msgid "Explorer"
+msgstr ""
+
+#: includes/pro-showcase.php:5
+msgid "Expressive"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1325
+msgid "Finish setup"
+msgstr ""
+
+#: includes/display-summary.php:34
+msgid "First assessment page with five questions, answer choices and navigation"
+msgstr ""
+
+#: includes/display-summary.php:31
+msgid "First page of the assessment. Your site’s fonts and colors may differ."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1364
+msgid "Five questions per page with Likert choices. Works everywhere."
+msgstr ""
+
+#: includes/display-summary.php:13
+msgid "Five questions per page, clear answer choices, and an instant personality type result."
+msgstr ""
+
+#: includes/pro-showcase.php:7
+msgid "Flexible"
+msgstr ""
+
+#: assets/js/pro-showcase.js:10
+msgid "Follow-up with Pro"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:5130
+msgid "Free %s"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1068
+msgid "Free plan available"
+msgstr ""
+
+#: includes/pro-showcase.php:71
+msgid "Full page"
+msgstr ""
+
+#: includes/pro-showcase.php:41
+msgid "Full Pro report with detailed traits and a next step"
+msgstr ""
+
+#: includes/pro-showcase.php:47 includes/pro-showcase.php:75
+msgid "Full sample personality report"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:735
+msgid "Get follow-up resources for your result"
+msgstr ""
+
+#: assets/js/assessment.js:336
+msgid "Get your full personality profile"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1506 includes/pro-showcase.php:59
+msgid "Give each question room."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1023
+msgid "Guided setup"
+msgstr ""
+
+#: assets/js/block-editor.js:333
+msgid "guides"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:2210
+msgid "Harmonizer"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:742
+msgid "Here is a copy of the result you requested."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1471
+msgid "Hide"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1456
+msgid "How much room the assessment takes up."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1356
+msgid "How visitors move through the assessment on every embed."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:738
+msgid "I agree to be contacted about this result and related resources."
+msgstr ""
+
+#: includes/pro-showcase.php:80
+msgid "I agree to receive my result and be contacted."
+msgstr ""
+
+#: includes/pro-context.php:12 includes/pro-showcase.php:60 includes/pro-showcase.php:81
+msgid "I often bring energy to social situations."
+msgstr ""
+
+#: includes/pro-showcase.php:9
+msgid "Idea style"
+msgstr ""
+
+#: includes/pro-showcase.php:63
+msgid "Illustrative previews, not your site activity. No contacts are collected and no messages are sent here."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1979 includes/class-b5tools-wp-plugin.php:5075
+msgid "Insights"
+msgstr ""
+
+#: assets/js/assessment.js:90 includes/class-b5tools-wp-plugin.php:4177
+msgid "Invalid answers payload."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:4255
+msgid "Invalid completion payload."
+msgstr ""
+
+#: assets/js/assessment.js:95
+msgid "Invalid lead result payload."
+msgstr ""
+
+#: includes/pro-showcase.php:9
+msgid "Inventive"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1259
+msgid "Keep connected"
+msgstr ""
+
+#: includes/pro-showcase.php:55
+msgid "Keep the conversation going."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1785
+msgid "Key environment"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1789
+msgid "Key prefix"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1064
+msgid "Key saved securely in WordPress"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1965
+msgid "Last 30 days"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1729
+msgid "Last check"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1714
+msgid "Last connection test"
+msgstr ""
+
+#: assets/js/block-editor.js:57
+msgid "Latest saved result"
+msgstr ""
+
+#: includes/display-summary.php:15
+msgid "Layout"
+msgstr ""
+
+#: assets/js/block-editor.js:279
+msgid "Leave as default unless this embed needs separate progress, saved results, leads, or analytics."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:833
+msgid "Leave blank to keep the saved key. Manual replacement is intended for development and support recovery only."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:736
+msgid "Leave your email and we will send relevant next steps for this result."
+msgstr ""
+
+#: assets/js/block-editor.js:47 includes/class-b5tools-wp-plugin.php:1443
+msgid "Light"
+msgstr ""
+
+#: includes/pro-showcase.php:29
+msgid "Light previews"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1869
+msgid "Link this site to your B5Tools account. You will return here automatically."
+msgstr ""
+
+#: assets/js/assessment.js:1875
+msgid "Loading assessment..."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1805
+msgid "Local analytics are stored in WordPress. The plugin also attempts to forward metadata-only events to B5Tools for account-level reporting."
+msgstr ""
+
+#: assets/js/block-editor.js:286 assets/js/block-editor.js:342 assets/js/block-editor.js:344
+msgid "Locale"
+msgstr ""
+
+#: assets/js/assessment.js:408
+msgid "Log in"
+msgstr ""
+
+#: assets/js/assessment.js:406
+msgid "Log in to view your result"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:2207 includes/class-b5tools-wp-plugin.php:2325 includes/pro-showcase.php:51 includes/pro-showcase.php:79
+msgid "Maker"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1936
+msgid "Manage sites"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1072
+msgid "Manage staging domains later"
+msgstr ""
+
+#: includes/pro-status.php:36
+msgid "Manage subscription"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:834
+msgid "Manual entry is intended for development and support recovery only. The key is stored in WordPress and sent only from the server."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1733
+msgid "Message"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:4727
+msgid "Missing B5Tools API key."
+msgstr ""
+
+#: assets/js/block-editor.js:226
+msgid "Mode"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:3949
+msgid "More personality types"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1124
+msgid "More shortcodes"
+msgstr ""
+
+#: assets/js/assessment.js:1299 assets/js/assessment.js:1403
+msgid "My personality type"
+msgstr ""
+
+#: assets/js/assessment.js:1459
+msgid "My personality type is %1$s — %2$s"
+msgstr ""
+
+#: assets/js/assessment.js:1460
+msgid "My personality type is %s."
+msgstr ""
+
+#: assets/js/assessment.js:1523
+msgid "My result: %s"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:2756
+msgid "n/a"
+msgstr ""
+
+#: includes/pro-showcase.php:80
+msgid "Name"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:2447
+msgid "Needs attention"
+msgstr ""
+
+#: assets/js/assessment.js:930
+msgid "Next"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:3955
+msgid "Next type"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:2048
+msgid "No activity recorded yet. Stats appear once visitors open an assessment."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:824
+msgid "No API key saved yet."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1744
+msgid "No diagnostics yet. Connect this site before running a connection test."
+msgstr ""
+
+#: assets/js/assessment.js:411
+msgid "No saved result yet"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1818
+msgid "No telemetry forwarding attempt has been recorded yet."
+msgstr ""
+
+#: assets/js/assessment.js:90 includes/class-b5tools-wp-plugin.php:4198
+msgid "No valid answers were submitted."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:4989
+msgid "none"
+msgstr ""
+
+#: assets/js/assessment.js:31
+msgid "Not at all"
+msgstr ""
+
+#: includes/pro-showcase.php:60 includes/pro-showcase.php:81
+msgid "Not at all like me"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:2454
+msgid "Not connected"
+msgstr ""
+
+#: includes/privacy-settings.php:13
+msgid "Nothing is posted automatically."
+msgstr ""
+
+#: includes/privacy-settings.php:18
+msgid "Off by default. Enable this only if you want the credit to appear on your site."
+msgstr ""
+
+#: includes/pro-context.php:12 includes/pro-showcase.php:60 includes/pro-showcase.php:81
+msgid "One question at a time"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1372
+msgid "One statement at a time with a smooth slider control."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1865
+msgid "One step left"
+msgstr ""
+
+#: includes/pro-showcase.php:59
+msgid "One-question-at-a-time sliders, Editorial styling and compact spacing give you more ways to present the same assessment."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1197 includes/class-b5tools-wp-plugin.php:1936
+msgid "Open B5Tools account"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1968
+msgid "Open B5Tools insights"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1329
+msgid "Open Connection settings below and run Test connection."
+msgstr ""
+
+#: assets/js/block-editor.js:194
+msgid "Optional link used when a logged-in user has no saved result yet."
+msgstr ""
+
+#: assets/js/block-editor.js:217
+msgid "Override site-wide display settings"
+msgstr ""
+
+#: assets/js/assessment.js:719
+msgid "Page %1$d / %2$d"
+msgstr ""
+
+#: assets/js/block-editor.js:30 includes/class-b5tools-wp-plugin.php:1363
+msgid "Paged radio"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:830
+msgid "Paste a replacement API key"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1109
+msgid "Paste a shortcode into any page or post to embed the assessment."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:830
+msgid "Paste API key"
+msgstr ""
+
+#: assets/js/assessment.js:1353 assets/js/assessment.js:851
+msgid "Personality assessment"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:881
+msgid "Personality assessments for WordPress"
+msgstr ""
+
+#: assets/js/assessment.js:1698
+msgid "personality type"
+msgstr ""
+
+#: assets/js/assessment.js:1523 includes/class-b5tools-wp-plugin.php:3888
+msgid "Personality type"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1468
+msgid "Personality type guide"
+msgstr ""
+
+#: assets/js/block-editor.js:332
+msgid "personality types"
+msgstr ""
+
+#: assets/js/block-editor.js:364 includes/class-b5tools-wp-plugin.php:3786
+msgid "Personality types"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1772
+msgid "PHP"
+msgstr ""
+
+#: assets/js/assessment.js:39
+msgid "Please answer every statement before viewing your result."
+msgstr ""
+
+#: assets/js/assessment.js:41
+msgid "Please wait a moment before trying again."
+msgstr ""
+
+#: assets/js/assessment.js:317
+msgid "Powered by %s"
+msgstr ""
+
+#: includes/pro-showcase.php:9
+msgid "Practical"
+msgstr ""
+
+#: includes/pro-showcase.php:29
+msgid "Preview appearance"
+msgstr ""
+
+#: includes/display-summary.php:18 includes/display-summary.php:21
+msgid "Preview Clean layout"
+msgstr ""
+
+#: includes/pro-showcase.php:56
+msgid "Preview the follow-up flow"
+msgstr ""
+
+#: assets/js/assessment.js:915
+msgid "Previous"
+msgstr ""
+
+#: includes/pro-context.php:10 includes/pro-showcase.php:52
+msgid "Previous result"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:3951
+msgid "Previous type"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1583 includes/class-b5tools-wp-plugin.php:1611 includes/class-b5tools-wp-plugin.php:1639 includes/class-b5tools-wp-plugin.php:1676 includes/class-b5tools-wp-plugin.php:5077
+msgid "Pro"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:5127
+msgid "Pro %s"
+msgstr ""
+
+#: includes/pro-status.php:21
+msgid "Pro access active"
+msgstr ""
+
+#: includes/pro-status.php:21
+msgid "Pro access not confirmed"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1506
+msgid "Pro adds one-question-at-a-time sliders, the Editorial style, and compact spacing."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1985
+msgid "Pro adds result distribution, drop-off, click reporting and CSV exports."
+msgstr ""
+
+#: includes/pro-showcase.php:81
+msgid "Pro adds these presentation choices to the same assessment. Light and dark appearance and English/Arabic are already included in Free."
+msgstr ""
+
+#: includes/pro-showcase.php:78
+msgid "Pro also includes top pages, click reporting and CSV exports."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1700
+msgid "Pro can keep result history for signed-in WordPress users, under your site’s privacy settings."
+msgstr ""
+
+#: assets/js/pro-showcase.js:8
+msgid "Pro insights"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:920 includes/pro-status.php:13
+msgid "Pro is installed, but access is not confirmed for this site. Free remains available and your Pro settings are kept."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:2362
+msgid "Pro preview - sample data"
+msgstr ""
+
+#: includes/pro-showcase.php:78
+msgid "Pro preview · sample data, not your site activity."
+msgstr ""
+
+#: assets/js/pro-showcase.js:7
+msgid "Pro report"
+msgstr ""
+
+#: includes/pro-showcase.php:29
+msgid "Product previews · sample data"
+msgstr ""
+
+#: assets/js/block-editor.js:314
+msgid "Products off"
+msgstr ""
+
+#: assets/js/block-editor.js:314
+msgid "Products on"
+msgstr ""
+
+#: includes/privacy-settings.php:8
+msgid "Progress, including unfinished answers, stays in that browser. Turning this off stops reading and saving it; it does not erase data already saved."
+msgstr ""
+
+#: assets/js/block-editor.js:327
+msgid "Publish the complete B5Tools personality type guide library."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1137
+msgid "Publish the complete personality type library on a page. Visitors can open and share each guide without leaving your site."
+msgstr ""
+
+#: assets/js/assessment.js:713
+msgid "Question %1$d / %2$d"
+msgstr ""
+
+#: includes/display-summary.php:16
+msgid "Questions per page"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:3937
+msgid "Questions worth asking"
+msgstr ""
+
+#: assets/js/assessment.js:34
+msgid "Quite a bit"
+msgstr ""
+
+#: assets/js/block-editor.js:88
+msgid "quiz"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:2004
+msgid "Range"
+msgstr ""
+
+#: includes/pro-showcase.php:72
+msgid "Read at full size"
+msgstr ""
+
+#: includes/pro-showcase.php:80
+msgid "Receive your result by email."
+msgstr ""
+
+#: includes/privacy-settings.php:51
+msgid "Receives completed answers to calculate the result. When activity tracking is enabled for the account, activity details such as page URLs and assessment events are also sent for reporting."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1205
+msgid "Reconnect site"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1858
+msgid "Reconnect this site"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1190
+msgid "Reconnect this site to replace the development key with a site-specific connection."
+msgstr ""
+
+#: includes/pro-showcase.php:5
+msgid "Reflective"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:2283
+msgid "Registered"
+msgstr ""
+
+#: assets/js/assessment.js:299
+msgid "Reload page"
+msgstr ""
+
+#: includes/privacy-settings.php:6
+msgid "Remember progress and the last result"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:4240
+msgid "Remote telemetry accepted."
+msgstr ""
+
+#: assets/js/block-editor.js:157
+msgid "Renders the assessment using your B5Tools plugin settings."
+msgstr ""
+
+#: assets/js/block-editor.js:156
+msgid "Renders the selected saved-result view for logged-in users."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1311
+msgid "Replace API key"
+msgstr ""
+
+#: includes/pro-showcase.php:70
+msgid "Report view"
+msgstr ""
+
+#: assets/js/assessment.js:925
+msgid "Reset"
+msgstr ""
+
+#: includes/pro-showcase.php:8
+msgid "Responsive"
+msgstr ""
+
+#: assets/js/assessment.js:1565
+msgid "Result card downloaded."
+msgstr ""
+
+#: includes/pro-showcase.php:56 includes/pro-showcase.php:80
+msgid "Result email"
+msgstr ""
+
+#: assets/js/block-editor.js:59
+msgid "Result history"
+msgstr ""
+
+#: assets/js/assessment.js:1870 assets/js/assessment.js:272 assets/js/assessment.js:410 includes/class-b5tools-wp-plugin.php:3775
+msgid "Result history is not active for this site right now."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1715
+msgid "Result of the most recent API check. The key itself is never shown."
+msgstr ""
+
+#: assets/js/block-editor.js:203
+msgid "Result options"
+msgstr ""
+
+#: assets/js/assessment.js:1545 assets/js/assessment.js:1554
+msgid "Result summary copied."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1981
+msgid "Result views"
+msgstr ""
+
+#: assets/js/pro-showcase.js:9
+msgid "Result-specific next steps"
+msgstr ""
+
+#: assets/js/block-editor.js:89
+msgid "results"
+msgstr ""
+
+#: assets/js/assessment.js:657
+msgid "Resume"
+msgstr ""
+
+#: assets/js/assessment.js:648
+msgid "Resume your assessment?"
+msgstr ""
+
+#: assets/js/assessment.js:1810
+msgid "Retake"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1215 includes/class-b5tools-wp-plugin.php:3248
+msgid "Retry connection"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1007
+msgid "Return connected"
+msgstr ""
+
+#: assets/js/assessment.js:973
+msgid "Return to answers"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:921 includes/pro-status.php:34
+msgid "Review connection"
+msgstr ""
+
+#: includes/pro-showcase.php:32
+msgid "Sample data · last 30 days"
+msgstr ""
+
+#: includes/pro-showcase.php:68
+msgid "Sample Pro report. PDF design and detailed trait results are Pro features."
+msgstr ""
+
+#: includes/pro-showcase.php:75
+msgid "Sample report page"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1311
+msgid "Save API key"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1502
+msgid "Save display settings"
+msgstr ""
+
+#: includes/privacy-settings.php:44
+msgid "Save privacy settings"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1700
+msgid "Save results for signed-in members"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:822
+msgid "Saved key:"
+msgstr ""
+
+#: assets/js/assessment.js:1811
+msgid "Saved on this device"
+msgstr ""
+
+#: assets/js/block-editor.js:176
+msgid "Saved result"
+msgstr ""
+
+#: assets/js/block-editor.js:58
+msgid "Saved result dashboard"
+msgstr ""
+
+#: includes/pro-context.php:10 includes/pro-showcase.php:52
+msgid "Saved result history"
+msgstr ""
+
+#: assets/js/block-editor.js:184
+msgid "Saved result view"
+msgstr ""
+
+#: assets/js/block-editor.js:253
+msgid "Scheme"
+msgstr ""
+
+#: assets/js/assessment.js:946
+msgid "Scoring..."
+msgstr ""
+
+#: assets/js/assessment.js:943
+msgid "See result"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1985
+msgid "See the patterns behind the completions."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:737
+msgid "Send me the resources"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:2212
+msgid "Sensemaker"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1405
+msgid "Serif headings, hairline rules, and a paper feel for content-first sites."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1056
+msgid "Set up later"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:860
+msgid "Settings saved."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:3447
+msgid "Setup skipped. Connect this site whenever you are ready."
+msgstr ""
+
+#: assets/js/assessment.js:1522
+msgid "Share result"
+msgstr ""
+
+#: assets/js/assessment.js:1538
+msgid "Shared."
+msgstr ""
+
+#: assets/js/assessment.js:1546 assets/js/assessment.js:1555
+msgid "Sharing is not available in this browser."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1472
+msgid "Show"
+msgstr ""
+
+#: includes/privacy-settings.php:16
+msgid "Show a B5Tools credit"
+msgstr ""
+
+#: includes/privacy-settings.php:12
+msgid "Show a Share action on the result. Visitors choose whether to share an image or copy their result summary."
+msgstr ""
+
+#: assets/js/block-editor.js:205
+msgid "Show WooCommerce product recommendations"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1003
+msgid "Sign in on B5Tools"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1852
+msgid "Site connected"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1173
+msgid "Site connection active"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1780
+msgid "Site domain"
+msgstr ""
+
+#: assets/js/block-editor.js:289 assets/js/block-editor.js:346
+msgid "Site language"
+msgstr ""
+
+#: assets/js/block-editor.js:31 includes/class-b5tools-wp-plugin.php:1371
+msgid "Slider"
+msgstr ""
+
+#: includes/pro-showcase.php:5
+msgid "Social energy"
+msgstr ""
+
+#: assets/js/assessment.js:33
+msgid "Somewhat"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:2209
+msgid "Spark"
+msgstr ""
+
+#: assets/js/assessment.js:666
+msgid "Start over"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:2330
+msgid "Started"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1981 includes/class-b5tools-wp-plugin.php:2055 includes/pro-showcase.php:34
+msgid "Starts"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1721
+msgid "Status"
+msgstr ""
+
+#: includes/pro-showcase.php:8
+msgid "Steady"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:2331
+msgid "Step 1 complete"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:2332
+msgid "Step 2 complete"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:2333
+msgid "Step 3 complete"
+msgstr ""
+
+#: includes/privacy-settings.php:50
+msgid "Stores plugin settings, the site connection and activity records used for Insights. Raw answers are not saved in the WordPress database."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:3906
+msgid "Strengths in everyday life"
+msgstr ""
+
+#: includes/pro-showcase.php:7
+msgid "Structure style"
+msgstr ""
+
+#: assets/js/block-editor.js:244 includes/class-b5tools-wp-plugin.php:1428
+msgid "Style source"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:2334
+msgid "Submitted"
+msgstr ""
+
+#: includes/pro-showcase.php:6
+msgid "Supportive"
+msgstr ""
+
+#: includes/pro-showcase.php:74
+msgid "Swipe or scroll inside the report to read each section."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1283
+msgid "System status"
+msgstr ""
+
+#: includes/pro-showcase.php:56 includes/pro-showcase.php:80
+msgid "Tags and automation by type"
+msgstr ""
+
+#: assets/js/assessment.js:413
+msgid "Take the assessment"
+msgstr ""
+
+#: assets/js/assessment.js:1426
+msgid "Take the assessment at %s"
+msgstr ""
+
+#: assets/js/assessment.js:412
+msgid "Take the assessment while logged in, then return here to view your result."
+msgstr ""
+
+#: assets/js/assessment.js:1462
+msgid "Take the assessment: %s"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:2308
+msgid "Team report bundle"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1738 includes/class-b5tools-wp-plugin.php:904
+msgid "Technical details"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1804
+msgid "Telemetry status"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1215
+msgid "Test connection"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:2443
+msgid "Test needed"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1159
+msgid "Test or manage this connection"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1326
+msgid "Test the saved connection to refresh the account and enable plan features."
+msgstr ""
+
+#: assets/js/assessment.js:38
+msgid "The assessment is temporarily unavailable. Please try again shortly."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:4260
+msgid "The completion result summary was invalid."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1866
+msgid "The connection is saved. Run a connection test to finish loading the account."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1119
+msgid "The embed becomes active as soon as this site is connected."
+msgstr ""
+
+#: assets/js/assessment.js:1577
+msgid "The image could not be prepared. Refresh the page to try again."
+msgstr ""
+
+#: assets/js/assessment.js:95
+msgid "The lead result summary was invalid."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:3795
+msgid "The personality type guides are temporarily unavailable. Please try again shortly."
+msgstr ""
+
+#: assets/js/assessment.js:1791 assets/js/assessment.js:272
+msgid "The result could not be displayed."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1859
+msgid "The saved key works, but it is not secured to this WordPress domain."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:3271
+msgid "The saved key works, but it is not secured to this WordPress domain. Reconnect this site to finish the upgrade."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1188
+msgid "The site key is saved, but account details have not refreshed yet. Test the connection or reconnect this site."
+msgstr ""
+
+#: assets/js/block-editor.js:235
+msgid "Theme"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1389
+msgid "Theme and mode access comes from the connected B5Tools account plan."
+msgstr ""
+
+#: assets/js/block-editor.js:376
+msgid "Theme-aware"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:2798
+msgid "This assessment is using a test credential and is not intended for a live site."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:4864
+msgid "This B5Tools account has no available live-site slots. Open Sites or Billing in your B5Tools account, then try again."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:4865
+msgid "This B5Tools account has used its monthly live assessment allowance. Review usage or billing in your B5Tools account."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:3308
+msgid "This B5Tools account is suspended. Open the B5Tools account to review its status; replacing the credential will not resolve a suspension."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:4870
+msgid "This B5Tools account is suspended. Open the B5Tools account to review its status."
+msgstr ""
+
+#: assets/js/assessment.js:652
+msgid "This browser has an unfinished B5Tools assessment."
+msgstr ""
+
+#: includes/pro-showcase.php:80
+msgid "This example does not collect or send data. Pro connects the visitor’s consent and result to your follow-up tools."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1854
+msgid "This installation uses a separate test credential and development allowance."
+msgstr ""
+
+#: assets/js/assessment.js:42
+msgid "This page has expired. Reload it, then try again."
+msgstr ""
+
+#: assets/js/assessment.js:407
+msgid "This result is saved to your WordPress account."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1119
+msgid "This shortcode follows the Display tab settings."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:3232
+msgid "This site connection was revoked or is no longer valid. Connect this site again."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:4869
+msgid "This site credential has been revoked. Connect the site again to create a new credential."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:4867
+msgid "This WordPress domain does not match the saved B5Tools site connection. Reconnect the site to verify this domain."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:4866
+msgid "This WordPress site is no longer connected to B5Tools. Connect the site again to continue."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:3480
+msgid "This WordPress site was disconnected from B5Tools."
+msgstr ""
+
+#: includes/pro-context.php:8 includes/pro-showcase.php:38 includes/pro-showcase.php:78
+msgid "Top result types"
+msgstr ""
+
+#: assets/js/assessment.js:292
+msgid "Try again"
+msgstr ""
+
+#: includes/pro-showcase.php:26
+msgid "Turn results into client conversations."
+msgstr ""
+
+#: assets/js/block-editor.js:172
+msgid "Type"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1480
+msgid "Type library page"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:2343
+msgid "Under 1 minute"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:3929
+msgid "Understanding each other"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:2750 includes/class-b5tools-wp-plugin.php:3273
+msgid "Unknown"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1915 includes/class-b5tools-wp-plugin.php:1934
+msgid "Unknown plan"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:2371
+msgid "Unlock with Pro"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:3105
+msgid "Unrestricted"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1690
+msgid "Upgrade"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:2383
+msgid "Upgrade to Pro"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1490
+msgid "Use B5Tools.ly guides"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1145
+msgid "Use override_display only when a specific page should ignore the site-wide Display settings."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1429
+msgid "Use the B5Tools palette or borrow the site theme colors where WordPress exposes them."
+msgstr ""
+
+#: assets/js/block-editor.js:43
+msgid "Use WordPress theme styling"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:3839
+msgid "Use your type as a starting point."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1441
+msgid "Used with B5Tools styling. WP theme styling follows the active WordPress theme instead."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:2743
+msgid "User"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:2977
+msgid "User #%d"
+msgstr ""
+
+#: assets/js/block-editor.js:160
+msgid "Uses site-wide display settings"
+msgstr ""
+
+#: assets/js/block-editor.js:206
+msgid "Uses the product mappings configured in B5 Persona settings."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1753
+msgid "Versions and endpoints used by this installation."
+msgstr ""
+
+#: assets/js/assessment.js:35
+msgid "Very much"
+msgstr ""
+
+#: includes/pro-showcase.php:60 includes/pro-showcase.php:81
+msgid "Very much like me"
+msgstr ""
+
+#: includes/pro-status.php:37
+msgid "View installed plugins"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:5263
+msgid "View Pro plans"
+msgstr ""
+
+#: includes/pro-showcase.php:46
+msgid "View sample report"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1981 includes/class-b5tools-wp-plugin.php:2054 includes/pro-showcase.php:34
+msgid "Views"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:2747
+msgid "Visitor"
+msgstr ""
+
+#: includes/pro-showcase.php:38
+msgid "Visitor distribution"
+msgstr ""
+
+#: includes/privacy-settings.php:49
+msgid "Visitor’s browser"
+msgstr ""
+
+#: includes/privacy-settings.php:7
+msgid "Visitors can return to an unfinished assessment or reopen their last result in the same browser."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:2211 includes/class-b5tools-wp-plugin.php:2326
+msgid "Wayfinder"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:3469
+msgid "We couldn’t disconnect this site right now. Your connection is still saved. Please try again shortly."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:3379
+msgid "We couldn’t finish connecting your site. Start the connection again."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1184 includes/class-b5tools-wp-plugin.php:3233
+msgid "We couldn’t reach B5Tools right now. Your connection details are saved. Please try again shortly."
+msgstr ""
+
+#: assets/js/assessment.js:40
+msgid "We couldn’t read your answers. Please review them and try again."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:3921
+msgid "What can get in the way"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:995
+msgid "What happens next"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:3945
+msgid "What your type can tell you."
+msgstr ""
+
+#: includes/privacy-settings.php:49
+msgid "When enabled above, assessment progress and the last result are saved on that device."
+msgstr ""
+
+#: includes/privacy-settings.php:47
+msgid "Where the data goes"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1768
+msgid "WordPress"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:2309
+msgid "Workshop ticket"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:1432
+msgid "WP theme"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:3256 includes/class-b5tools-wp-plugin.php:3300 includes/class-b5tools-wp-plugin.php:3351 includes/class-b5tools-wp-plugin.php:3439 includes/class-b5tools-wp-plugin.php:3457
+msgid "You are not allowed to manage B5 Persona settings."
+msgstr ""
+
+#: includes/pro-showcase.php:79
+msgid "You can also show relevant WooCommerce recommendations and let signed-in members keep their result history."
+msgstr ""
+
+#: includes/pro-showcase.php:51 includes/pro-showcase.php:79
+msgid "You give ideas a practical shape."
+msgstr ""
+
+#: includes/pro-showcase.php:13
+msgid "You see possibilities beyond the obvious."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:999
+msgid "You're here"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:741
+msgid "Your {result} result"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:916
+msgid "Your account has Pro."
+msgstr ""
+
+#: assets/js/assessment.js:973
+msgid "Your answers are still here."
+msgstr ""
+
+#: includes/display-summary.php:12
+msgid "Your assessment"
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:3230 includes/class-b5tools-wp-plugin.php:4845
+msgid "Your B5Tools account is suspended. Open your B5Tools account to review its status."
+msgstr ""
+
+#: includes/class-b5tools-wp-plugin.php:3946
+msgid "Your B5Tools type summarises a pattern in your Big Five traits. It is not a diagnosis, a prediction, or a permanent definition of who you are."
+msgstr ""
+
+#: includes/pro-showcase.php:64
+msgid "Your connection, assessment and settings carry over. Install B5Tools Pro alongside B5 Persona with a Pro plan."
+msgstr ""
+
+#: includes/pro-showcase.php:80
+msgid "Your name"
+msgstr ""
+
+#: includes/pro-showcase.php:56
+msgid "Your personality result"
+msgstr ""
+
+#: includes/pro-status.php:11
+msgid "Your Pro tools are available on this site. Manage your subscription from your B5Tools account."
+msgstr ""
+
+#: assets/js/assessment.js:1351 assets/js/assessment.js:1447 assets/js/assessment.js:1800
+msgid "Your result"
+msgstr ""
+
+#: assets/js/assessment.js:409
+msgid "Your result is not available yet"
+msgstr ""
+
+#: includes/privacy-settings.php:50
+msgid "Your WordPress site"
+msgstr ""
+
